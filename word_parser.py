@@ -165,7 +165,7 @@ def process_pdfs_in_folder(folder_path, word, output_file):
 if __name__ == "__main__":
     # Configuration - Modify these values as needed
     PDF_FOLDER = "./pdfs"  # Path to folder containing PDF files
-    SEARCH_WORD = "antler"  # Word to search for
+    SEARCH_WORD = "bang"  # Word to search for
     OUTPUT_FILE = "word_results.txt"  # Output file name
     
     process_pdfs_in_folder(PDF_FOLDER, SEARCH_WORD, OUTPUT_FILE)
